@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Joel Restaurant | Kerala Heritage Billing &amp; Dining</title>
+    <meta
+      name="description"
+      content="Full-stack billing suite for Joel Restaurant with curated Kerala cuisine, invoicing, and QR-enabled sharing."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="#top" aria-label="Joel Restaurant home">
+          <span class="brand-mark">JR</span>
+          <div class="brand-text">
+            <strong>Joel Restaurant</strong>
+            <span>Kerala Heritage Dining</span>
+          </div>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#menu">Cuisine</a></li>
+            <li><a href="#invoice">Billing</a></li>
+            <li><a href="#saved">Invoices</a></li>
+            <li><a href="#story">Story</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="button ghost" id="printInvoiceBtn">Print / PDF</button>
+          <button type="button" class="button primary" id="saveInvoiceBtn">Save Invoice</button>
+        </div>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Kerala coastal indulgence</p>
+            <h1>Billing crafted for the spice route of India.</h1>
+            <p class="hero-lead">
+              Joel Restaurant brings together signature cuisine, handcrafted experiences, and a billing suite that lets
+              your team serve every guest with grace. Manage dining, takeaway, and curated experiences in one elegant workflow.
+            </p>
+            <div class="hero-actions">
+              <a class="button hero-primary" href="#menu">Explore Menu</a>
+              <a class="button hero-secondary" href="#invoice">Start Billing</a>
+            </div>
+            <ul class="hero-metrics">
+              <li><strong>40+</strong><span>Signature dishes</span></li>
+              <li><strong>5★</strong><span>Hospitality grade</span></li>
+              <li><strong>Multi-mandalam</strong><span>GST ready</span></li>
+            </ul>
+          </div>
+          <figure class="hero-figure">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=960&q=80"
+              alt="Traditional Kerala dining table with banana leaf thali and coconut decor"
+            />
+            <figcaption>
+              Our chefs plate Kerala's coastal harvest daily — photograph by Alex Haney via Unsplash.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container menu-section" id="menu">
+        <div class="menu-header">
+          <p class="eyebrow">Taste the coast</p>
+          <h2>Signature Kerala gastronomy</h2>
+          <p>
+            Tap any dish to add it directly to this guest's invoice. All menu pricing syncs with the backend, so your
+            billing is always current across properties. The table below lists our full heritage spread with
+            approximate dine-in pricing.
+          </p>
+        </div>
+        <div class="menu-table-wrapper">
+          <table class="menu-table" aria-label="Joel Restaurant menu with approximate prices">
+            <thead>
+              <tr>
+                <th scope="col">No</th>
+                <th scope="col">Dish Name</th>
+                <th scope="col">Approx. Price (₹)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Puttu with Kadala Curry</td><td>₹80</td></tr>
+              <tr><td>2</td><td>Appam with Veg Stew</td><td>₹90</td></tr>
+              <tr><td>3</td><td>Idiyappam with Egg Curry</td><td>₹100</td></tr>
+              <tr><td>4</td><td>Kerala Parotta with Beef Curry</td><td>₹150</td></tr>
+              <tr><td>5</td><td>Sadya (Full Meal)</td><td>₹200</td></tr>
+              <tr><td>6</td><td>Karimeen Pollichathu</td><td>₹250</td></tr>
+              <tr><td>7</td><td>Meen Curry (Fish Curry)</td><td>₹150</td></tr>
+              <tr><td>8</td><td>Chemmeen Curry (Prawn Curry)</td><td>₹220</td></tr>
+              <tr><td>9</td><td>Kozhi Varutharachathu (Chicken Roast)</td><td>₹180</td></tr>
+              <tr><td>10</td><td>Erachi Varattiyathu (Beef Dry Fry)</td><td>₹200</td></tr>
+              <tr><td>11</td><td>Duck Roast</td><td>₹250</td></tr>
+              <tr><td>12</td><td>Kappa with Meen Curry</td><td>₹130</td></tr>
+              <tr><td>13</td><td>Malabar Chicken Biryani</td><td>₹180</td></tr>
+              <tr><td>14</td><td>Pazham Pori (Banana Fritters)</td><td>₹50</td></tr>
+              <tr><td>15</td><td>Ada Pradhaman</td><td>₹90</td></tr>
+              <tr><td>16</td><td>Palada Payasam</td><td>₹100</td></tr>
+              <tr><td>17</td><td>Neychoru (Ghee Rice)</td><td>₹120</td></tr>
+              <tr><td>18</td><td>Chatti Pathiri</td><td>₹100</td></tr>
+              <tr><td>19</td><td>Unniyappam</td><td>₹40</td></tr>
+              <tr><td>20</td><td>Parippu Vada with Tea</td><td>₹30</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div id="menuGrid" class="menu-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="container main-grid" id="invoice">
+        <section class="card invoice-builder">
+          <form id="invoiceForm">
+            <fieldset class="fieldset">
+              <legend>Customer &amp; order details</legend>
+              <div class="form-grid">
+                <label>
+                  <span>Customer name</span>
+                  <input type="text" id="customerName" placeholder="e.g. Joel John" autocomplete="name" />
+                </label>
+                <label>
+                  <span>Invoice ID</span>
+                  <input type="text" id="invoiceId" readonly />
+                </label>
+              </div>
+              <label class="notes-label">
+                <span>Order notes / dietary preferences</span>
+                <textarea
+                  id="invoiceNotes"
+                  rows="3"
+                  placeholder="No onion, extra coconut chutney, deliver to counter 3."
+                ></textarea>
+              </label>
+            </fieldset>
+
+            <fieldset class="fieldset">
+              <legend>Invoice line items</legend>
+              <div class="table-wrapper">
+                <table>
+                  <thead>
+                  <tr>
+                    <th>Item</th>
+                    <th>Quantity</th>
+                    <th>Unit price</th>
+                    <th>Discount</th>
+                    <th>Line total</th>
+                    <th><span class="sr-only">Actions</span></th>
+                  </tr>
+                  </thead>
+                  <tbody id="lineItemsBody"></tbody>
+                </table>
+              </div>
+              <div class="line-actions">
+                <button type="button" class="button secondary" id="addLineItemBtn">Add custom item</button>
+                <button type="button" class="button ghost" id="clearInvoiceBtn">Clear invoice</button>
+              </div>
+            </fieldset>
+          </form>
+
+          <div class="totals card">
+            <div class="totals-row">
+              <span>Subtotal</span>
+              <span id="subtotalDisplay">₹0.00</span>
+            </div>
+            <div class="totals-row grand-total">
+              <span>Grand total</span>
+              <span id="grandTotalDisplay">₹0.00</span>
+            </div>
+          </div>
+        </section>
+
+        <aside class="sidebar">
+          <section class="card" id="share">
+            <h2>Share invoice</h2>
+            <p class="help-text">
+              Save first to generate a QR code and live link. Share with guests for contactless checkout.
+            </p>
+            <div id="qrContainer" class="qr-container">
+              <div class="qr-placeholder">Save invoice to view QR.</div>
+            </div>
+            <div class="share-url">
+              <label for="shareableUrl"><span class="sr-only">Shareable URL</span></label>
+              <textarea id="shareableUrl" readonly rows="2"></textarea>
+              <button type="button" class="button ghost" id="copyUrlBtn">Copy link</button>
+            </div>
+          </section>
+
+          <section class="card" id="payment">
+            <h2>Payment</h2>
+            <p class="help-text">Scan QR code with any UPI app (PhonePe, Google Pay, Paytm) to pay.</p>
+            <div id="paymentQrContainer" class="qr-container">
+              <div class="qr-placeholder">Add items and save invoice to generate payment QR.</div>
+            </div>
+            <div class="payment-options">
+              <label>
+                <span>UPI ID (optional)</span>
+                <input type="text" id="upiId" placeholder="yourname@paytm" value="joelrestaurant@paytm" />
+              </label>
+              <div class="payment-status" id="paymentStatus">
+                <span class="status-badge pending">Payment Pending</span>
+              </div>
+              <button type="button" class="button primary" id="markPaidBtn" style="display: none;">Mark as Paid</button>
+            </div>
+          </section>
+
+          <section class="card" id="receipt">
+            <h2>Receipt</h2>
+            <p class="help-text">Generate and print receipt after payment confirmation.</p>
+            <button type="button" class="button primary" id="generateReceiptBtn" disabled>Generate Receipt</button>
+            <button type="button" class="button secondary" id="printReceiptBtn" style="display: none;">Print Receipt</button>
+            <div id="receiptContainer" class="receipt-container" style="display: none;"></div>
+          </section>
+
+          <section class="card" id="saved">
+            <h2>Saved invoices</h2>
+            <p class="help-text">Fetched from the backend so every service station stays in sync.</p>
+            <ul id="savedInvoicesList" class="saved-list" aria-live="polite"></ul>
+          </section>
+        </aside>
+      </section>
+
+      <section class="story" id="story">
+        <div class="container story-grid">
+          <div class="story-media">
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80"
+              alt="Chef plating Kerala seafood curry at a boutique kitchen"
+            />
+          </div>
+          <div class="story-copy">
+            <p class="eyebrow">Joel Restaurant</p>
+            <h2>From backwaters to balance sheets.</h2>
+            <p>
+              Our billing platform was born in a heritage coconut grove on the banks of Ashtamudi Lake. We wanted the
+              warmth of Kerala hospitality to extend beyond the dining hall into every interaction. Today, Joel Restaurant
+              powers boutique dining rooms with menu management, GST-ready invoicing, and shareable guest experiences.
+            </p>
+            <div class="story-list">
+              <article>
+                <h3>Kitchen to cloud</h3>
+                <p>Curate menus centrally and sync pricing across every property in real time.</p>
+              </article>
+              <article>
+                <h3>GST harmonised</h3>
+                <p>Supports Kerala state slabs, cess, and reporting exports for accountants.</p>
+              </article>
+              <article>
+                <h3>Deploy anywhere</h3>
+                <p>
+                  Push the frontend to Netlify/Vercel, and run the API on Render, Railway, or Fly.io with SQLite or
+                  Postgres.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container deployment" id="deployment">
+        <div class="card instructions">
+          <h2>Deploying Joel Restaurant</h2>
+          <ol>
+            <li>
+              <strong>Backend</strong>: `cd backend && npm install`. Start locally with `npm run dev`. Deploy with
+              Render/Railway (Node 18), set `DATABASE_URL` if using external Postgres; defaults to SQLite file.
+            </li>
+            <li>
+              <strong>Frontend</strong>: host the root directory (`index.html`, `styles.css`, `script.js`) on Netlify or
+              Vercel. Set environment variable `VITE_API_BASE` or update `window.__MALABAR_API__` in `script.js` if
+              serving from a different domain.
+            </li>
+            <li>
+              <strong>Connect</strong>: ensure CORS on backend allows the frontend domain. Update `window.__MALABAR_API__`
+              before build or via inline script tag.
+            </li>
+            <li><strong>Mobile QR</strong>: scan the QR onscreen to open the invoice on any device instantly.</li>
+            <li><strong>Data backup</strong>: schedule nightly export via `GET /api/invoices/export` (extend backend for CSV).</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; <span data-year></span> Joel Restaurant. All rights reserved.</p>
+        <a class="inline-link" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script>
+      window.__MALABAR_API__ = window.__MALABAR_API__ || "";
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js" integrity="sha384-yTOLwObAun1vDLteA94ppIqhzyapMI2vlA38nSxtMkkr4kfdrWxG84/sMwpZ2ZgK" crossorigin="anonymous"></script>
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
